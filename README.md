@@ -135,3 +135,4 @@ Check out the full **[SolarSync User Manual & Setup Guide](file:///home/jjf2009/
 - **IoT hardware & Arduino Development**: Google Deepmind Antigravity & Pair Developer
 - **Backend Architecture**: Express API Team
 - **UI/UX Design & Frontend**: Expo & NativeWind Mobile Engineers
+# SalarSyncProject
